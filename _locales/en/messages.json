@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "CreatorPulse - Multi-Platform Article Analytics"
+  },
+  "extDescription": {
+    "message": "Local-first multi-platform article analytics dashboard for creators. Built-in Juejin, Zhihu, Nowcoder, Xiaohongshu templates & no-code visual picker."
+  },
+  "actionTitle": {
+    "message": "CreatorPulse Article Analytics"
+  }
+}

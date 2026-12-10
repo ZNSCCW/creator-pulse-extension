@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "CreatorPulse - 多平台文章数据监控看板"
+  },
+  "extDescription": {
+    "message": "零后端、纯本地的多平台个人文章数据监控看板。内置掘金、知乎、牛客网、小红书模板，支持可视化点选零代码扩展任意平台。"
+  },
+  "actionTitle": {
+    "message": "CreatorPulse 文章数据监控"
+  }
+}

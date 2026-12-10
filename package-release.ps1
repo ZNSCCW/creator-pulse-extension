@@ -26,6 +26,7 @@ if (Test-Path $zipPath) {
 $includeItems = @(
     'manifest.json',
     'background.js',
+    '_locales',
     'shared',
     'content',
     'popup',
