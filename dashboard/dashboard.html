@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorPulse - 多平台文章数据看板</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-logo">CP</span>
+        <div>
+          <div class="brand-title">CreatorPulse</div>
+          <div class="brand-sub">个人多平台数据看板</div>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="overview">📊 总览看板</button>
+        <button class="nav-item" data-view="articles">📝 文章列表</button>
+        <button class="nav-item" data-view="trends">📈 趋势与快照</button>
+        <button class="nav-item" data-view="platforms">🧩 平台管理</button>
+        <button class="nav-item" data-view="settings">⚙️ 备份与设置</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="btn-theme-toggle" class="theme-btn">🌙 切换深色模式</button>
+        <button id="btn-open-about" class="theme-btn" style="margin-top:6px;">☕ 关于与支持作者</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div id="platform-filter-pills" class="filter-pills"></div>
+        <div class="topbar-actions">
+          <button id="btn-add-platform" class="btn btn-secondary">➕ 添加新平台</button>
+          <button id="btn-sync-all" class="btn btn-primary">🔄 一键同步全部</button>
+        </div>
+      </header>
+
+      <div id="sync-progress-bar" class="sync-bar hidden">
+        <span id="sync-progress-text">正在同步...</span>
+      </div>
+
+      <div id="demo-banner" class="demo-banner hidden">
+        <span>当前正在查看模拟演示数据。开始采集你自己的账号前，可随时清空演示数据。</span>
+        <button id="btn-clear-demo" class="btn btn-sm btn-secondary">清空演示数据</button>
+      </div>
+
+      <div id="main-content" class="content"></div>
+    </main>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-box" class="modal"></div>
+  </div>
+
+  <script src="../shared/parser.js"></script>
+  <script src="../shared/default-platforms.js"></script>
+  <script src="../shared/about-config.js"></script>
+  <script src="../shared/storage.js"></script>
+  <script src="charts.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

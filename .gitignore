@@ -1,0 +1,32 @@
+# 打包产物与扩展签名私钥（切勿提交 .pem）
+dist/
+*.zip
+*.crx
+*.pem
+
+# 个人导出的备份与数据报表（防止误传个人文章数据）
+creator-pulse-backup-*.json
+creator-pulse-articles-*.csv
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 编辑器与 IDE 配置
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+tmp/
+temp/

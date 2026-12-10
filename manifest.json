@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "CreatorPulse - 多平台文章数据监控看板",
+  "version": "1.0.0",
+  "description": "零后端、纯本地的多平台个人文章数据监控看板。内置掘金、知乎、牛客网、小红书模板，支持可视化点选零代码扩展任意平台。",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "activeTab"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CreatorPulse 文章数据监控",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorPulse</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-logo">CP</span>
+        <div>
+          <div class="brand-name">CreatorPulse</div>
+          <div class="brand-sub">多平台文章数据看板</div>
+        </div>
+      </div>
+      <button id="btn-open-dashboard" class="btn-dashboard">打开看板 ↗</button>
+    </header>
+
+    <section class="summary-strip">
+      <div class="stat-mini">
+        <div class="stat-val" id="stat-articles">0</div>
+        <div class="stat-lbl">监控文章</div>
+      </div>
+      <div class="stat-mini">
+        <div class="stat-val" id="stat-views">0</div>
+        <div class="stat-lbl">总阅读</div>
+      </div>
+      <div class="stat-mini">
+        <div class="stat-val" id="stat-likes">0</div>
+        <div class="stat-lbl">总点赞</div>
+      </div>
+    </section>
+
+    <section class="card" id="current-page-card">
+      <div class="card-title">当前标签页</div>
+      <div id="page-match-area" class="page-match-area">加载中...</div>
+    </section>
+
+    <div id="status-banner" class="status-banner hidden"></div>
+
+    <section class="card">
+      <div class="card-header-row">
+        <span class="card-title">已配置平台</span>
+        <button id="btn-sync-all" class="link-btn">🔄 一键同步全部</button>
+      </div>
+      <div id="platform-list" class="platform-list"></div>
+    </section>
+  </div>
+
+  <script src="../shared/parser.js"></script>
+  <script src="../shared/default-platforms.js"></script>
+  <script src="../shared/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
