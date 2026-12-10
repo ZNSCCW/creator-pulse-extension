@@ -944,11 +944,15 @@ tr:hover td {
 }
 
 .qr-card img {
-  width: 150px;
-  height: 150px;
+  max-width: 100%;
+  max-height: 210px;
+  width: auto;
+  height: auto;
   object-fit: contain;
-  border-radius: 6px;
+  border-radius: 8px;
   background: #FFF;
+  display: block;
+  margin: 0 auto;
 }
 
 .qr-label {

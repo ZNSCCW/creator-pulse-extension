@@ -15,14 +15,14 @@
     message:
       'CreatorPulse 是一款面向内容创作者的纯本地多平台数据汇总工具。如果它帮到了你，欢迎给个好评、分享给朋友，或自愿请作者喝杯咖啡 ☕（完全自愿，所有功能永久免费）。',
     links: {
-      github: '',       // 例如: 'https://github.com/yourname/creator-pulse-extension'
-      feedback: '',     // 例如: 'https://github.com/yourname/creator-pulse-extension/issues'
+      github: 'https://github.com/ZNSCCW/creator-pulse-extension',
+      feedback: 'https://github.com/ZNSCCW/creator-pulse-extension/issues',
       afdian: '',       // 例如: 'https://afdian.com/a/yourname'
       buyMeACoffee: ''  // 例如: 'https://buymeacoffee.com/yourname'
     },
     qrCodes: {
-      wechat: '',       // 例如: '../assets/donate-wechat.png'
-      alipay: ''        // 例如: '../assets/donate-alipay.png'
+      wechat: '../assets/donate-wechat.png',
+      alipay: '../assets/donate-alipay.png'
     }
   };
 })(typeof globalThis !== 'undefined' ? globalThis : self);
